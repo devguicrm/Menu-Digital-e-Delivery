@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Menu Digital Delivery: cardápio online com carrinho e pedido via WhatsApp." />
+  <title>Menu Digital | Delivery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-content">
+      <a href="#home" class="brand" aria-label="Menu Digital">
+        <span class="brand-icon"><i class="fa-solid fa-burger"></i></span>
+        <span>Menu<span>Delivery</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="cart-btn" id="openCart" aria-label="Abrir carrinho">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cartCount">0</span>
+      </button>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="tag"><i class="fa-solid fa-fire"></i> Delivery rápido e prático</span>
+          <h1>Seu pedido online, direto no WhatsApp.</h1>
+          <p>
+            Cardápio digital responsivo com categorias, carrinho de compras, cálculo automático e envio do pedido para atendimento via WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn-primary"><i class="fa-solid fa-utensils"></i> Ver cardápio</a>
+            <button class="btn-secondary" id="openCartHero"><i class="fa-solid fa-bag-shopping"></i> Meu pedido</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>+20</strong><span>Itens no menu</span></div>
+            <div><strong>WhatsApp</strong><span>Pedido automático</span></div>
+            <div><strong>Mobile</strong><span>100% responsivo</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="plate">
+            <div class="plate-inner">
+              <i class="fa-solid fa-burger"></i>
+            </div>
+          </div>
+          <div class="floating-card card-one"><i class="fa-solid fa-motorcycle"></i> Entrega rápida</div>
+          <div class="floating-card card-two"><i class="fa-solid fa-star"></i> Mais pedidos</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section highlights">
+      <div class="container highlights-grid">
+        <article class="highlight-card reveal">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          <h3>Mobile first</h3>
+          <p>Interface pensada para clientes pedirem direto pelo celular.</p>
+        </article>
+        <article class="highlight-card reveal">
+          <i class="fa-brands fa-whatsapp"></i>
+          <h3>Pedido via WhatsApp</h3>
+          <p>O carrinho gera uma mensagem completa com itens e dados do cliente.</p>
+        </article>
+        <article class="highlight-card reveal">
+          <i class="fa-solid fa-filter"></i>
+          <h3>Filtro por categoria</h3>
+          <p>O cliente navega por lanches, pizzas, bebidas, sobremesas e combos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="cardapio">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="tag">Cardápio</span>
+          <h2>Escolha seus favoritos</h2>
+          <p>Adicione itens ao carrinho e finalize seu pedido pelo WhatsApp.</p>
+        </div>
+
+        <div class="search-row reveal">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput" placeholder="Buscar item do cardápio...">
+          </div>
+        </div>
+
+        <div class="category-bar reveal" id="categoryBar">
+          <button class="category-btn active" data-category="todos">Todos</button>
+          <button class="category-btn" data-category="lanches">Lanches</button>
+          <button class="category-btn" data-category="pizzas">Pizzas</button>
+          <button class="category-btn" data-category="bebidas">Bebidas</button>
+          <button class="category-btn" data-category="sobremesas">Sobremesas</button>
+          <button class="category-btn" data-category="combos">Combos</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="sobre">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <i class="fa-solid fa-kitchen-set"></i>
+        </div>
+        <div class="about-text reveal">
+          <span class="tag">Sobre o projeto</span>
+          <h2>Cardápio funcional para restaurantes e delivery.</h2>
+          <p>
+            Este projeto simula um cardápio digital completo para pequenos negócios, com foco em conversão, praticidade e experiência do usuário.
+          </p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Carrinho com controle de quantidade</li>
+            <li><i class="fa-solid fa-check"></i> Cálculo automático de subtotal e entrega</li>
+            <li><i class="fa-solid fa-check"></i> Formulário de dados do cliente</li>
+            <li><i class="fa-solid fa-check"></i> Envio do pedido formatado para WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div class="container contact-box reveal">
+        <div>
+          <span class="tag">Contato</span>
+          <h2>Quer adaptar esse cardápio para um negócio real?</h2>
+          <p>Troque os produtos, número do WhatsApp e identidade visual para usar em qualquer restaurante, lanchonete ou delivery.</p>
+        </div>
+        <a href="#cardapio" class="btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Testar cardápio</a>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <span>Seu carrinho</span>
+        <h2>Resumo do pedido</h2>
+      </div>
+      <button id="closeCart" aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <form class="order-form" id="orderForm">
+      <h3>Dados para entrega</h3>
+      <label for="customerName">Nome</label>
+      <input type="text" id="customerName" placeholder="Seu nome" required>
+
+      <label for="customerPhone">Telefone</label>
+      <input type="tel" id="customerPhone" placeholder="(41) 99999-9999" required>
+
+      <label for="deliveryType">Tipo de pedido</label>
+      <select id="deliveryType">
+        <option value="Entrega">Entrega</option>
+        <option value="Retirada no balcão">Retirada no balcão</option>
+      </select>
+
+      <label for="customerAddress">Endereço</label>
+      <input type="text" id="customerAddress" placeholder="Rua, número, bairro">
+
+      <label for="paymentMethod">Pagamento</label>
+      <select id="paymentMethod">
+        <option value="Pix">Pix</option>
+        <option value="Cartão">Cartão</option>
+        <option value="Dinheiro">Dinheiro</option>
+      </select>
+
+      <label for="orderNotes">Observações</label>
+      <textarea id="orderNotes" rows="3" placeholder="Ex: tirar cebola, ponto da carne, troco..."></textarea>
+    </form>
+
+    <div class="cart-summary">
+      <div><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div>
+      <div><span>Entrega</span><strong id="deliveryFee">R$ 6,00</strong></div>
+      <div class="total-line"><span>Total</span><strong id="total">R$ 0,00</strong></div>
+      <button class="checkout-btn" id="checkoutBtn"><i class="fa-brands fa-whatsapp"></i> Finalizar pelo WhatsApp</button>
+      <button class="clear-btn" id="clearCart">Limpar carrinho</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <button class="floating-cart" id="floatingCart" aria-label="Abrir carrinho flutuante">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="floatingCartCount">0</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
